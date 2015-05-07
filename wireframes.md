@@ -1,13 +1,13 @@
-![user signup](http://i.imgur.com/h2X1rHx.png)
+![user signup](http://i.imgur.com/rKOZYci.png)
 
-![user sign in]
+![user sign in](http://i.imgur.com/RsI7HWt.png)
 
-![user prof](<a href="http://imgur.com/XFiEXo0"><img src="http://i.imgur.com/XFiEXo0.png" title="source: imgur.com" /></a>)
+![user prof](http://i.imgur.com/XFiEXo0.png)
 
-![index](<a href="http://imgur.com/NuGUFh7"><img src="http://i.imgur.com/NuGUFh7.png" title="source: imgur.com" /></a>)
+![index](http://i.imgur.com/NuGUFh7.png)
 
-![individual video page](<a href="http://imgur.com/I23jFGt"><img src="http://i.imgur.com/I23jFGt.png" title="source: imgur.com" /></a>)
+![individual video page](http://i.imgur.com/I23jFGt.png)
 
-![add a comment](<a href="http://imgur.com/YqZN07f"><img src="http://i.imgur.com/YqZN07f.png" title="source: imgur.com" /></a>)
+![add a comment](http://i.imgur.com/YqZN07f.png)
 
 ![add a video](http://i.imgur.com/h2X1rHx.png)
